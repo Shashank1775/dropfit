@@ -1,0 +1,7 @@
+[
+  { "id": "maya", "name": "Maya", "email": "maya@example.com", "photo": "/shoppers/maya.jpg", "size": "S", "fit": "slim", "styles": ["minimal", "classic", "evening"], "colours": ["cream", "black", "lilac"], "avoid": ["rust"] },
+  { "id": "jordan", "name": "Jordan", "email": "jordan@example.com", "photo": "/shoppers/jordan.jpg", "size": "M", "fit": "relaxed", "styles": ["street", "sporty"], "colours": ["black", "grey", "green"], "avoid": ["pink", "lilac"] },
+  { "id": "priya", "name": "Priya", "email": "priya@example.com", "photo": "/shoppers/priya.jpg", "size": "S", "fit": "regular", "styles": ["romantic", "evening", "classic"], "colours": ["lilac", "pink", "cream"], "avoid": ["grey"] },
+  { "id": "sam", "name": "Sam", "email": "sam@example.com", "photo": "/shoppers/sam.jpg", "size": "L", "fit": "relaxed", "styles": ["workwear", "vintage", "cosy"], "colours": ["rust", "camel", "green"], "avoid": ["lilac"] },
+  { "id": "leo", "name": "Leo", "email": "leo@example.com", "photo": "/shoppers/leo.jpg", "size": "M", "fit": "regular", "styles": ["classic", "minimal"], "colours": ["blue", "white", "camel"], "avoid": ["green"] }
+]

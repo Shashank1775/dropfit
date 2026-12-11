@@ -1,0 +1,16 @@
+[
+  { "sku": "KR-101", "title": "Boxy wool overshirt", "category": "outerwear", "colours": ["camel"], "fit": "relaxed", "styles": ["minimal", "workwear"], "price": 148, "image": "/garments/kr-101.jpg", "isNew": true },
+  { "sku": "KR-102", "title": "Cropped puffer jacket", "category": "outerwear", "colours": ["black"], "fit": "regular", "styles": ["street", "sporty"], "price": 189, "image": "/garments/kr-102.jpg", "isNew": true },
+  { "sku": "KR-103", "title": "Ribbed mock-neck knit", "category": "knitwear", "colours": ["cream"], "fit": "slim", "styles": ["minimal", "classic"], "price": 96, "image": "/garments/kr-103.jpg", "isNew": true },
+  { "sku": "KR-104", "title": "Fair-isle crew sweater", "category": "knitwear", "colours": ["green", "cream"], "fit": "relaxed", "styles": ["classic", "cosy"], "price": 118, "image": "/garments/kr-104.jpg", "isNew": true },
+  { "sku": "KR-105", "title": "Satin slip dress", "category": "dresses", "colours": ["lilac"], "fit": "slim", "styles": ["evening", "romantic"], "price": 132, "image": "/garments/kr-105.jpg", "isNew": true },
+  { "sku": "KR-106", "title": "Corduroy shirt jacket", "category": "outerwear", "colours": ["rust"], "fit": "relaxed", "styles": ["workwear", "vintage"], "price": 124, "image": "/garments/kr-106.jpg", "isNew": true },
+  { "sku": "KR-107", "title": "Heavyweight hoodie", "category": "tops", "colours": ["grey"], "fit": "relaxed", "styles": ["street", "sporty", "cosy"], "price": 78, "image": "/garments/kr-107.jpg", "isNew": true },
+  { "sku": "KR-108", "title": "Poplin button-down shirt", "category": "tops", "colours": ["blue", "white"], "fit": "regular", "styles": ["classic", "minimal"], "price": 72, "image": "/garments/kr-108.jpg", "isNew": true },
+  { "sku": "KR-109", "title": "Knit midi dress", "category": "dresses", "colours": ["black"], "fit": "slim", "styles": ["minimal", "evening"], "price": 140, "image": "/garments/kr-109.jpg", "isNew": true },
+  { "sku": "KR-001", "title": "Everyday crew tee", "category": "tops", "colours": ["white"], "fit": "regular", "styles": ["minimal"], "price": 32, "image": "/garments/kr-001.jpg", "isNew": false },
+  { "sku": "KR-002", "title": "Denim trucker jacket", "category": "outerwear", "colours": ["blue"], "fit": "regular", "styles": ["workwear", "vintage"], "price": 128, "image": "/garments/kr-002.jpg", "isNew": false },
+  { "sku": "KR-003", "title": "Breton long-sleeve top", "category": "tops", "colours": ["navy", "white"], "fit": "regular", "styles": ["classic"], "price": 45, "image": "/garments/kr-003.jpg", "isNew": false },
+  { "sku": "KR-004", "title": "Floral wrap dress", "category": "dresses", "colours": ["pink"], "fit": "regular", "styles": ["romantic"], "price": 110, "image": "/garments/kr-004.jpg", "isNew": false },
+  { "sku": "KR-005", "title": "Fleece quarter-zip", "category": "tops", "colours": ["olive"], "fit": "relaxed", "styles": ["sporty", "cosy"], "price": 85, "image": "/garments/kr-005.jpg", "isNew": false }
+]

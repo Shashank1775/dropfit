@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+/* DropFit design tokens. Use these names (bg-ink, text-thread, border-seam, font-display, hangtag...) instead of raw hex. */
+@theme {
+  --color-chalk: #f4f5f7; /* page */
+  --color-ink: #14183a; /* text, primary surfaces */
+  --color-cobalt: #2b3bff; /* actions, live progress */
+  --color-blush: #f2c4ce; /* shopper-facing warmth */
+  --color-thread: #6e7391; /* secondary text */
+  --color-seam: #d9dbe3; /* hairlines */
+  --color-alert: #d7263d; /* failed / rejected */
+  --font-sans: var(--font-archivo), system-ui, sans-serif;
+}
+
+/* Extended-width Archivo: the label-maker voice for headlines and big numbers. */
+@utility font-display {
+  font-weight: 800;
+  font-variation-settings: "wdth" 125;
+  letter-spacing: -0.015em;
+  line-height: 0.95;
+}
+
+/* The signature element: a hang tag with a punched hole. Default white on ink text; override with bg-* / text-*. */
+@utility hangtag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.3rem 0.85rem 0.3rem 1.65rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.2;
+  background: #fff;
+  color: var(--color-ink);
+  clip-path: polygon(0.7rem 0, 100% 0, 100% 100%, 0.7rem 100%, 0 50%);
+  mask: radial-gradient(circle 0.2rem at 1rem 50%, #0000 95%, #000);
+}
+
+body {
+  background: var(--color-chalk);
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-cobalt);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* The garment rail: a bar with every item hanging from a hook. */
+.rail {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  border-top: 2px solid var(--color-ink);
+  padding-bottom: 0.75rem;
+}
+.rail > li {
+  position: relative;
+  flex-shrink: 0;
+  padding-top: 1.25rem;
+}
+.rail > li::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 1px;
+  height: 1.25rem;
+  background: var(--color-ink);
+}
+
+/* The one motion moment: a cobalt running stitch around a look while Clothsy renders it. */
+.stitch {
+  background:
+    linear-gradient(90deg, var(--color-cobalt) 50%, #0000 0) 0 0 / 12px 2px repeat-x,
+    linear-gradient(90deg, var(--color-cobalt) 50%, #0000 0) 0 100% / 12px 2px repeat-x,
+    linear-gradient(0deg, var(--color-cobalt) 50%, #0000 0) 0 0 / 2px 12px repeat-y,
+    linear-gradient(0deg, var(--color-cobalt) 50%, #0000 0) 100% 0 / 2px 12px repeat-y,
+    #fff;
+  animation: stitch 0.7s linear infinite;
+}
+@keyframes stitch {
+  to {
+    background-position: 12px 0, -12px 100%, 0 -12px, 100% 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .stitch {
+    animation: none;
+  }
+}
